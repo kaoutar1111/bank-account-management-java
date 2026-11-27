@@ -37,7 +37,7 @@ public class BankGUI2 extends JFrame implements ActionListener {
 		bt_queryTransactions = new JButton("Query Transactions");
 
 		labelCopyRights = new JLabel(
-				"======================================All Rights reserved to @PATRÍCIA & @KAOUTAR======================================");
+				"======================================All Rights reserved to @KAOUTAR======================================");
 		labelCopyRights.setForeground(Color.BLUE);
 
 		bt_openAccount.addActionListener(this);
