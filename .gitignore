@@ -1,0 +1,9 @@
+﻿.idea/
+.settings/
+bin/
+out/
+*.class
+*.iml
+.classpath
+.project
+temp_accounts.txt
